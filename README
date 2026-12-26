@@ -1,0 +1,48 @@
+Name: Ynson Liew
+ID: 23151583
+
+## Synopsis
+Assignment of Fundamentals of Programming COMP1005
+
+## Submission Notes
+Academic Extension Approved till 18/10/2025 11:59pm AWST
+
+## Contents
+README - readme file for Assignment
+adventureworld.py - program (driver code) for simulating theme park
+Rides.py - Ride classes for adventureworld.py
+Patrons.py - Patron classes and straight-line movement and pathfinding for adventureworld.py
+map1.csv - input for batch mode: Terrain (Summer, 10 stalls)
+map2.csv - input for batch mode: Terrain (Autumn/Spring, 10 stalls)
+map3.csv - input for batch mode: Terrain (Winter, 10 stalls)
+para.csv - input for batch mode: Parameters (2 rides per person)
+testRidesClass.py - class code to allow testRides1.py and testRides2.py to run (based on older code)
+testRides1.py - code to test plotting the rides
+testRides2.py - code to test movement of the rides
+testPatrons1Class.py - class code to allow testPatrons1.py to run (based on older code)
+testPatrons1.py - code to test plotting of patrons at entrance area
+FOP_Assignment Report_23151583 - PDF of Assignment Report
+
+## Dependencies
+numpy
+matplotlib - pyplot, patches
+random
+math
+sys
+os
+Rides - Pirate, Ferris, DropTower, Slingshot
+Patrons - Patron
+
+## Instructions to Run the Program
+On the command line, run adventureworld.py using python3. Follow the prompts using the Interactive Mode (User Questions) or Batch Mode (Files) to run the simulation. If using Batch Mode, be sure to write file names that exist in the folder adventureworld.py is running from.
+
+## Version information
+12/09/2025 - initial version of Assignment files, derived from PracTest3.
+01/10/2025 - updated task4.py to append Pirates into a general listof rides, as opposed to individual objects.
+05/10/2025 - updated file names, made pirate ship swing.
+08/10/2025 - created the Ferris Wheel object and made it rotate.
+12/10/2025 - created the Slingshot and Drop Tower rides, and made them move.
+15/10/2025 - created testRides2.py to test movement of rides, plotted Patrons onto theme park.
+16/10/2025 - created code for Patrons to be able to pathfind to middle of each ride, wait, then move to another ride, then disappear.
+17/10/2025 - created movement and queue management system for Patrons. Also varied the number of rides each Patrons can see, and ride duration & queue length. Added general background. Also, made 3 backgrounds based on Summer, Autumn/Spring, and Winter. Changed number of patrons per season (10, 20, 30). Varied Queue Length, Time before Boarding, Ride Duration. Began coding for ride states - idle vs stationary
+18/10/2025 - created obstacles (stalls) that spawn on the grassed areas. Fixed pathfinding to account for obstacles. Also fixed ride boarding interval. Finalised Interactive and Batch Mode. All Features Done. Created terrain and parameter files for Batch Mode. Finalised all files for submission.
